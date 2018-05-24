@@ -1,12 +1,12 @@
-=Welcome to the VICTORIA wiki!
+= Welcome to the VICTORIA wiki!
 
 :author: grj
-:toc:
+:toc: macro
 
-==Title1
-
+== Title1
+:toc: []
 lalal
 
-==Title2
-
+== Title2
+:toc: []
 lololol
