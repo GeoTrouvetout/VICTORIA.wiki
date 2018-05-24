@@ -1,12 +1,11 @@
-= Welcome to the VICTORIA wiki!
+= Guide
+:author: GRJ
+:toc: 
 
-:author: grj
-:toc: macro
+== Section A
 
-== Title1
-:toc: []
-lalal
+content
 
-== Title2
-:toc: []
-lololol
+== Section B
+
+content
